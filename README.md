@@ -1,4 +1,4 @@
-# 代码整洁之道 · Go 适配精读
+# 代码整洁之道 · Go 
 
 《代码整洁之道》的读书笔记，全部落到 Go 工程实践：结构体、interface、包、goroutine、channel、error、testing。
 
