@@ -89,7 +89,7 @@ var uid int64
 ❌ 典型反面：`var tmp int`、`var data []byte`、`func DoSomething()`
 这类名字，没有传递任何意图。
 
-## 二、本章逐条规则拆解 + Go正反示例
+## 二、逐条规则拆解 + Go正反示例
 
 ### 规则1：名字要揭示意图（最重要一条）
 
