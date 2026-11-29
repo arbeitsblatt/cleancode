@@ -54,6 +54,7 @@ markdown_extensions:
   - def_list
   - footnotes
   - md_in_html
+  - nl2br
   - toc:
       permalink: true
       slugify: !!python/object/apply:pymdownx.slugs.slugify
@@ -80,12 +81,29 @@ markdown_extensions:
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
 nav:
-  - 首页: index.md
-  - 第一部分 · 基础:
-      - 为什么需要整洁代码: chapters/01-why-clean-code.md
-      - 命名之道: chapters/02-naming.md
-  - 第二部分 · 实践:
-      - 函数与职责: chapters/03-functions.md
-      - 注释与文档: chapters/04-comments.md
+  - 前言: index.md
+  - 第一部分 · 基础表达:
+      - 第1章 整洁代码: part1/01-clean-code.md
+      - 第2章 有意义的命名: part1/02-naming.md
+      - 第3章 函数: part1/03-functions.md
+      - 第4章 注释: part1/04-comments.md
+      - 第5章 格式: part1/05-format.md
+  - 第二部分 · 数据与设计:
+      - 第6章 对象和数据结构: part2/06-data-structures.md
+      - 第7章 异常处理: part2/07-errors.md
+      - 第8章 边界: part2/08-boundaries.md
+  - 第三部分 · 测试与重构:
+      - 第9章 单元测试: part3/09-unit-tests.md
+      - 第10章 类: part3/10-classes.md
+      - 第11章 系统: part3/11-systems.md
+      - 第12章 迭代: part3/12-iteration.md
+  - 第四部分 · 并发与持续匠艺:
+      - 第13章 并发: part4/13-concurrency.md
+      - 第14章 持续: part4/14-continuous.md
+      - 第15章 JUnit 内幕: part4/15-junit-internals.md
+      - 第16章 重构逐步改进: part4/16-refactoring.md
+      - 第17章 味道与启发: part4/17-smells.md
+      - 第18章 并发回顾: part4/18-concurrency-review.md
+  - 全书复盘: review.md
   - 附录:
-      - 如何阅读本书: chapters/00-how-to-read.md
+      - 团队 Go 规范汇总: appendix/team-conventions.md

@@ -2,3 +2,5 @@ site/
 __pycache__/
 *.pyc
 .venv/
+# 原始读书笔记：本地素材，不随书稿发布
+doc/
