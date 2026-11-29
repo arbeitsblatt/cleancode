@@ -2,3 +2,56 @@
 .md-footer {
   display: none;
 }
+
+/* 正文末尾的上一章 / 下一章导航 */
+.md-typeset .chapter-nav {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 3rem 0 1.5rem;
+}
+
+.md-typeset .chapter-nav__link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--md-primary-fg-color);
+  border-radius: 0.2rem;
+  color: var(--md-primary-fg-color);
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.md-typeset .chapter-nav__link:hover {
+  background-color: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+}
+
+.md-typeset .chapter-nav__link--prev::before {
+  content: "← ";
+}
+
+.md-typeset .chapter-nav__link--next {
+  grid-column: 2;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.md-typeset .chapter-nav__link--next::after {
+  content: " →";
+}
+
+.md-typeset .chapter-nav--single .chapter-nav__link {
+  grid-column: 1 / -1;
+}
+
+.md-typeset .chapter-nav__label {
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  opacity: 0.75;
+}
+
+.md-typeset .chapter-nav__title {
+  font-weight: 700;
+}

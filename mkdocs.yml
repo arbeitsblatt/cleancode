@@ -46,6 +46,9 @@ theme:
 extra_css:
   - assets/stylesheets/custom.css
 
+hooks:
+  - hooks.py
+
 plugins:
   - search:
       lang: zh
