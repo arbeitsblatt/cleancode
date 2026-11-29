@@ -168,9 +168,6 @@ func ListOrderWithDeleted(uid int64) ([]Order, error)
 Go识别：IDE灰色标识、golangci-lint `unused` 检查
 药方：直接删除；要恢复去git历史找，不要留在代码里
 
-### 原著里Go几乎碰不到、可以忽略的味道
-
-类继承相关：狒狒继承、临时字段、子类冗余、向下转型等，Go无继承，跳过。
 
 ## 四、坏味道识别&处理决策树
 

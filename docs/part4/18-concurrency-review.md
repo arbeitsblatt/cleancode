@@ -131,7 +131,7 @@ go runTask(ctx)
 
 > 误区：看到IO等待就无脑开goroutine，不做限流，瞬间打爆下游。
 
-### 3.4 并发的坏味道清单（Go项目CR重点）
+### 3.4 并发的坏味道清单
 
 1. **无边界goroutine**：循环里直接go func，没有协程池、没有计数，流量上来瞬间OOM
    药方：使用worker池、带缓冲channel控制并发上限，errgroup管控一组任务
