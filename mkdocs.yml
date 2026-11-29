@@ -1,0 +1,91 @@
+site_name: 代码整洁之道
+site_description: 一本关于如何写出干净、可维护代码的实践指南
+site_author: arbeitsblatt
+site_url: https://arbeitsblatt.github.io/cleancode/
+repo_url: https://github.com/arbeitsblatt/cleancode
+repo_name: arbeitsblatt/cleancode
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.indexes
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.code.annotate
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: 切换到浅色模式
+  font:
+    text:
+      - Noto Sans SC
+      - Roboto
+    code:
+      - JetBrains Mono
+      - Roboto Mono
+
+plugins:
+  - search:
+      lang: zh
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - 首页: index.md
+  - 第一部分 · 基础:
+      - 为什么需要整洁代码: chapters/01-why-clean-code.md
+      - 命名之道: chapters/02-naming.md
+  - 第二部分 · 实践:
+      - 函数与职责: chapters/03-functions.md
+      - 注释与文档: chapters/04-comments.md
+  - 附录:
+      - 如何阅读本书: chapters/00-how-to-read.md
