@@ -38,5 +38,3 @@ cleancode/
 - **标签页**：`=== "标题"` 切换
 - **图表**：Mermaid 代码块
 - **任务列表**：`- [ ]` 复选框
-
-详见 [MkDocs Material 文档](https://squidfunk.github.io/mkdocs-material/)。
